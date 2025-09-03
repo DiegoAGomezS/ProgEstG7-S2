@@ -1,0 +1,14 @@
+C:\Users\dg212\source\repos\Ejemplo01\Ejemplo01\obj\Debug\net8.0\Ejemplo01.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\dg212\source\repos\Ejemplo01\Ejemplo01\obj\Debug\net8.0\Ejemplo01.AssemblyInfoInputs.cache
+C:\Users\dg212\source\repos\Ejemplo01\Ejemplo01\obj\Debug\net8.0\Ejemplo01.AssemblyInfo.cs
+C:\Users\dg212\source\repos\Ejemplo01\Ejemplo01\obj\Debug\net8.0\Ejemplo01.csproj.CoreCompileInputs.cache
+C:\Users\dg212\source\repos\Ejemplo01\Ejemplo01\bin\Debug\net8.0\Ejemplo01.exe
+C:\Users\dg212\source\repos\Ejemplo01\Ejemplo01\bin\Debug\net8.0\Ejemplo01.deps.json
+C:\Users\dg212\source\repos\Ejemplo01\Ejemplo01\bin\Debug\net8.0\Ejemplo01.runtimeconfig.json
+C:\Users\dg212\source\repos\Ejemplo01\Ejemplo01\bin\Debug\net8.0\Ejemplo01.dll
+C:\Users\dg212\source\repos\Ejemplo01\Ejemplo01\bin\Debug\net8.0\Ejemplo01.pdb
+C:\Users\dg212\source\repos\Ejemplo01\Ejemplo01\obj\Debug\net8.0\Ejemplo01.dll
+C:\Users\dg212\source\repos\Ejemplo01\Ejemplo01\obj\Debug\net8.0\refint\Ejemplo01.dll
+C:\Users\dg212\source\repos\Ejemplo01\Ejemplo01\obj\Debug\net8.0\Ejemplo01.pdb
+C:\Users\dg212\source\repos\Ejemplo01\Ejemplo01\obj\Debug\net8.0\Ejemplo01.genruntimeconfig.cache
+C:\Users\dg212\source\repos\Ejemplo01\Ejemplo01\obj\Debug\net8.0\ref\Ejemplo01.dll
